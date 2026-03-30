@@ -1,0 +1,19 @@
+{
+  "name": "mrp-system",
+  "version": "1.0.0",
+  "description": "轻量级物料需求计划(MRP)系统",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": ["MRP", "ERP", "物料需求计划", "库存管理"],
+  "author": "MRP System Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
